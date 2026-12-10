@@ -15,12 +15,14 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 ## 🧠 About Me
 
-- **온프레미스 RAG 챗봇** 설계 → 구축 → 운영 배포
-- **FastAPI + Next.js + PostgreSQL/Qdrant** 기반 LLM SaaS 풀스택 개발
+- **폐쇄망 RAG 챗봇** 설계 → 구축 → 배포·운영 (외교부)
+- **AI 자율제조 국책 R&D** (주관기관): 절단조건 최적화·결함 검출 AI 모델, 학습 데이터셋 설계·구축
+- **FastAPI + React/Next.js + PostgreSQL/Qdrant** 기반 SaaS·업무 플랫폼 풀스택 개발 (프로젝트 관리 플랫폼, 큐레이션 SaaS)
+- **생성형 AI POC**: AI 롤플레이 트레이닝 — 음성 합성, 발음 명료도(GOP) 분석, 루브릭 자동평가
 - **온디바이스 AI**: Flutter + Gemma 온디바이스 추론 (LiteRT)
 - **AI 데이터 파이프라인**: 멀티소스 수집·정제 → PDF→QnA 데이터셋 생성 → LLM Judge 평가
 - **보안 자동화**: 보안 점검·조치 자동화 플랫폼
-- **Claude Code 기반 Agentic 개발 환경** 구축 (멀티에이전트 리뷰·훅·자동화)
+- **Claude Code 기반 Agentic 개발 환경** 구축 (멀티에이전트 리뷰·훅·자동화), **MCP 서버 오픈소스 공개** (tistory-mcp · PyPI)
 
 ---
 
@@ -118,6 +120,9 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
+### v2.11.0 (2026-12-10)
+- About Me를 주요 작업 기준으로 갱신 — 폐쇄망 RAG 챗봇 배포·운영, 국책 R&D, 업무 플랫폼 풀스택, 생성형 AI POC, MCP 오픈소스 공개 반영
+
 ### v2.10.0 (2026-12-10)
 - Featured Projects 제목을 2027로 변경
 - RAG 챗봇(외교부 폐쇄망 배포·운영)·AI 롤플레이 트레이닝(교보생명)을 Featured에서 Career Projects로 이동
