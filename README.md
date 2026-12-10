@@ -40,10 +40,13 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 <img src="assets/badges/fastapi.svg"/> <img src="assets/badges/spring-boot.svg"/> <img src="assets/badges/next-js.svg"/> <img src="assets/badges/react.svg"/> <img src="assets/badges/vite.svg"/> <img src="assets/badges/tailwind-css.svg"/> <img src="assets/badges/shadcn-ui.svg"/> <img src="assets/badges/vue-js.svg"/> <img src="assets/badges/flutter.svg"/> <img src="assets/badges/pyside6.svg"/> 
 
-**Data / Infra**
+**Data**
 
-<img src="assets/badges/postgresql.svg"/> <img src="assets/badges/qdrant.svg"/> <img src="assets/badges/sqlite.svg"/> <img src="assets/badges/bigquery.svg"/> <img src="assets/badges/docker.svg"/> <img src="assets/badges/redis.svg"/> <img src="assets/badges/celery.svg"/>
-<img src="assets/badges/kubernetes-k3s.svg"/> <img src="assets/badges/grafana.svg"/> <img src="assets/badges/mlflow.svg"/> <img src="assets/badges/dvc.svg"/> <img src="assets/badges/linux-wsl2.svg"/>
+<img src="assets/badges/postgresql.svg"/> <img src="assets/badges/qdrant.svg"/> <img src="assets/badges/sqlite.svg"/> <img src="assets/badges/bigquery.svg"/> <img src="assets/badges/redis.svg"/> <img src="assets/badges/celery.svg"/>
+
+**DevOps / Infra**
+
+<img src="assets/badges/docker.svg"/> <img src="assets/badges/kubernetes-k3s.svg"/> <img src="assets/badges/grafana.svg"/> <img src="assets/badges/mlflow.svg"/> <img src="assets/badges/dvc.svg"/> <img src="assets/badges/linux-wsl2.svg"/>
 
 ---
 
@@ -120,6 +123,9 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
+### v2.12.3 (2026-12-10)
+- Tech Stack에 DevOps / Infra 묶음 분리(Docker·Kubernetes·Grafana·MLflow·DVC·Linux), 기존 Data / Infra는 Data로 변경
+
 ### v2.12.2 (2026-12-10)
 - Tech Stack AI / LLM에 TensorFlow·Machine Learning 배지 추가
 
