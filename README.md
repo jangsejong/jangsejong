@@ -42,7 +42,7 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 **Data**
 
-<img src="assets/badges/postgresql.svg"/> <img src="assets/badges/qdrant.svg"/> <img src="assets/badges/sqlite.svg"/> <img src="assets/badges/bigquery.svg"/> <img src="assets/badges/apache-spark.svg"/> <img src="assets/badges/redis.svg"/> <img src="assets/badges/celery.svg"/>
+<img src="assets/badges/postgresql.svg"/> <img src="assets/badges/qdrant.svg"/> <img src="assets/badges/sqlite.svg"/> <img src="assets/badges/bigquery.svg"/> <img src="assets/badges/apache-spark.svg"/> <img src="assets/badges/apache-airflow.svg"/> <img src="assets/badges/redis.svg"/> <img src="assets/badges/celery.svg"/>
 
 **DevOps / Infra**
 
@@ -123,6 +123,9 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
+### v2.12.5 (2026-12-10)
+- Data에 Apache Airflow 배지 추가
+
 ### v2.12.4 (2026-12-10)
 - Data에 Apache Spark 배지 추가
 - DevOps / Infra의 Kubernetes(k3s) 배지를 Kubernetes(k8s)·K3s 두 개로 분리
