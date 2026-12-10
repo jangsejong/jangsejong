@@ -42,11 +42,11 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 **Data**
 
-<img src="assets/badges/postgresql.svg"/> <img src="assets/badges/qdrant.svg"/> <img src="assets/badges/sqlite.svg"/> <img src="assets/badges/bigquery.svg"/> <img src="assets/badges/redis.svg"/> <img src="assets/badges/celery.svg"/>
+<img src="assets/badges/postgresql.svg"/> <img src="assets/badges/qdrant.svg"/> <img src="assets/badges/sqlite.svg"/> <img src="assets/badges/bigquery.svg"/> <img src="assets/badges/apache-spark.svg"/> <img src="assets/badges/redis.svg"/> <img src="assets/badges/celery.svg"/>
 
 **DevOps / Infra**
 
-<img src="assets/badges/docker.svg"/> <img src="assets/badges/kubernetes-k3s.svg"/> <img src="assets/badges/grafana.svg"/> <img src="assets/badges/mlflow.svg"/> <img src="assets/badges/dvc.svg"/> <img src="assets/badges/linux-wsl2.svg"/>
+<img src="assets/badges/docker.svg"/> <img src="assets/badges/kubernetes.svg"/> <img src="assets/badges/k3s.svg"/> <img src="assets/badges/grafana.svg"/> <img src="assets/badges/mlflow.svg"/> <img src="assets/badges/dvc.svg"/> <img src="assets/badges/linux-wsl2.svg"/>
 
 ---
 
@@ -123,6 +123,10 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
+### v2.12.4 (2026-12-10)
+- Data에 Apache Spark 배지 추가
+- DevOps / Infra의 Kubernetes(k3s) 배지를 Kubernetes(k8s)·K3s 두 개로 분리
+
 ### v2.12.3 (2026-12-10)
 - Tech Stack에 DevOps / Infra 묶음 분리(Docker·Kubernetes·Grafana·MLflow·DVC·Linux), 기존 Data / Infra는 Data로 변경
 
