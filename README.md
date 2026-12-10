@@ -28,30 +28,31 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 **Programming**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+<img src="assets/badges/python.svg"/> <img src="assets/badges/typescript.svg"/> <img src="assets/badges/dart.svg"/>
 
 **AI / LLM**
 
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/> <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"/> <img src="https://img.shields.io/badge/RAG%20%7C%20bge--m3%20%7C%20BM25%2BRRF-121D33?style=flat-square"/>
+<img src="assets/badges/ollama.svg"/> <img src="assets/badges/gemma.svg"/> <img src="assets/badges/hugging-face.svg"/> <img src="assets/badges/claude.svg"/> <img src="assets/badges/rag-bge-m3-bm25-rrf.svg"/>
 
 **Backend / Frontend**
 
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> 
+<img src="assets/badges/fastapi.svg"/> <img src="assets/badges/next-js.svg"/> <img src="assets/badges/react.svg"/> <img src="assets/badges/vue-js.svg"/> <img src="assets/badges/flutter.svg"/> 
 
 **Data / Infra**
 
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/> <img src="https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes(k3s)-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/> <img src="https://img.shields.io/badge/Linux%20%2F%20WSL2-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+<img src="assets/badges/postgresql.svg"/> <img src="assets/badges/qdrant.svg"/> <img src="assets/badges/sqlite.svg"/> <img src="assets/badges/bigquery.svg"/> <img src="assets/badges/docker.svg"/>
+<img src="assets/badges/kubernetes-k3s.svg"/> <img src="assets/badges/grafana.svg"/> <img src="assets/badges/linux-wsl2.svg"/>
 
 ---
 
 ## 🚀 Featured Projects (2026)
 
-> 현재 소속에서 수행 중인 프로젝트들입니다. 업무 특성상 대부분 private 저장소이며, 프로젝트 내용은 일반화해 소개합니다. 문의 주시면 소개 가능한 범위에서 설명드립니다.
+> 현재 소속에서 수행 중인 프로젝트와 개인 오픈소스(tistory-mcp)입니다. 업무 프로젝트는 특성상 대부분 private 저장소이며, 내용은 일반화해 소개합니다. 문의 주시면 소개 가능한 범위에서 설명드립니다.
 
 | 프로젝트 | 소개 | 핵심 기술 | 상태 |
 |---|---|---|---|
 | **온프레미스 RAG 챗봇** | 단일 Docker 컨테이너 RAG — 하이브리드 검색(bge-m3 + 형태소 BM25 + RRF), PII 필터·안전 게이트, 출처 하이라이트 | FastAPI · Ollama(Gemma) · SQLite VectorStore · Vue 3 | ✅ 운영 |
+| **프로젝트 관리 플랫폼** | 모듈형 프로젝트 관리 웹 플랫폼 — 설치 환경별 기능 모듈 구성, 전자서명 기반 라이선스 | FastAPI · React(Vite) · PostgreSQL | 🏗 개발 중 |
 | **온디바이스 접근성 도우미** | 온디바이스 AI 스마트폰 접근성 도우미 — 앱 자동 분류 큰글씨 런처·음성 명령 실행·생활 루틴 추천 | Flutter · Gemma 4 E2B on-device · LiteRT-LM | ✅ 완료 |
 | **AI 위험 판별 서비스** | 다중 신호 기반 위험 판별 PWA — 예방·탐지·사후 대응 단계별 안내 | Next.js 15 · FastAPI · Spring Boot · GCP Cloud Run | ✅ 완료 |
 | **큐레이션 SaaS** | 다중 소스 일일 자동 수집 + 시맨틱 임베딩 매칭 큐레이션 | FastAPI · Next.js 15 · PostgreSQL · Qdrant | ✅ 운영 |
@@ -59,9 +60,9 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 | **도메인 특화 AI 플랫폼** | 멀티 모델 패밀리 설계, 다중 품질 게이트 데이터 파이프라인, 프라이버시 보존 학습 | Python · LangGraph · ChromaDB · vLLM | 🏗 개발 중 |
 | **보안 점검 자동화 플랫폼** | 점검·조치 자동화 데스크톱 플랫폼 — 확장형 에이전트 아키텍처, 실시간 스트리밍 UI | PySide6 · Bash/PowerShell 에이전트 · SQLite | 🏗 개발 중 |
 | **qna-dataset-generator** | PDF→QnA 데이터셋 다단계 파이프라인 — 시맨틱 청킹, LLM Judge 평가, ROUGE 중복·과복사 검증, 멀티호스트 GPU 병렬 | Python · Ollama · pdfplumber | ✅ 완료 |
-| **claude_dashboard** | Claude Code 토큰 사용량 대시보드 — 로컬 JSONL 로그 파싱 기반 증분 수집·멱등 적재·시각화 | FastAPI · PostgreSQL · Grafana | ✅ 완료 |
+| **AI 코딩 사용량 대시보드** | Claude Code 토큰 사용량 대시보드 — 로컬 JSONL 로그 파싱 기반 증분 수집·멱등 적재·시각화 | FastAPI · PostgreSQL · Grafana | ✅ 완료 |
 | [**tistory-mcp**](https://github.com/jangsejong/tistory-mcp) | 티스토리 블로그 운영을 AI 클라이언트의 MCP 도구로 노출 — 세션 기반 API 어댑터, 마크다운→HTML 변환, 발행 안전 게이트(비공개 기본·삭제 확인·호출 상한), PyPI 배포(`uvx tistory-mcp`) | Python · MCP SDK · httpx · Playwright | ✅ v0.2.0 · 공개 · PyPI |
-| **wslim** | WSL2 가상디스크 용량 회수 자동화 — 부팅 없는 fstrim, 기본 dry-run, 볼륨 삭제 경로 없음 | PowerShell · Pester | ✅ v0.3.2 |
+| **WSL2 디스크 회수 도구** | WSL2 가상디스크 용량 회수 자동화 — 부팅 없는 fstrim, 기본 dry-run, 볼륨 삭제 경로 없음 | PowerShell · Pester | ✅ v0.3.2 |
 | **AI Usage Hub** | 조직 AI/LLM 사용량 통합 모니터링 — 2계층 수집(Admin API + LiteLLM 게이트웨이), Shadow AI 가시화, 인원 단위 비용 집계 | FastAPI · Next.js · LiteLLM | 🧪 POC |
 
 이 외에도 **신규 솔루션 기획·설계**, **문서 작성 자동화**, **원격 인프라 구성** 등 기획·자동화 작업을 병행합니다.
@@ -72,6 +73,7 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 | 프로젝트 | 수행 내용 | 분야 |
 |---|---|---|
+| **자율제조 기반 조선용 알루미늄 초후판 고품질·고효율 절단시스템 개발** (2026~) | 국책 R&D 과제 참여 | AI · R&D |
 | **지방재정 지능화 서비스 구축사업** (2025) | 과기정통부·NIA 초거대 AI 서비스 개발 지원사업 공공과제(한국지역정보개발원 발주 · 행정안전부 협력) — 지방재정정책지원시스템 '정책도움e' 생성형 AI 서비스의 기반이 되는 **지방재정 데이터 ETL 파이프라인 구축 및 DB 설계·마이그레이션** 수행 | AI · Data Engineering |
 | **글로벌 가상피팅 커뮤니티 플랫폼 구축 연구과제** (2024) | 중소기업기술정보진흥원(TIPA) R&D 과제 — 2D/3D Hybrid Virtual Try-on 엔진 개발을 통한 글로벌 가상피팅 커뮤니티 플랫폼 구축, **연구원으로 참여** | Computer Vision · R&D |
 | **대상(주) 시장 데이터 대시보드** (2024) | 청정원·종가 브랜드의 식품기업 대상(주)을 고객사로, 시장·커머스 데이터를 **매주 크롤링·정제하여 대시보드로 제공** | Data Pipeline |
@@ -118,6 +120,11 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
+### v2.9.0 (2026-12-10)
+- 배지 이미지를 저장소 내 SVG(assets/badges)로 전환 — 외부 이미지 프록시가 막힌 네트워크에서 엑스박스로 보이던 문제 해결
+- Career Projects에 국책 R&D 과제명 추가, Featured Projects에 프로젝트 관리 플랫폼 추가
+- 비공개 저장소명 2건을 일반명으로 변경, 안내문에 개인 오픈소스 구분 표기
+
 ### v2.8.0 (2026-12-10)
 - Writing 섹션에 블로그 글 3건 추가(tistory-mcp 공개 글, Claude 모델 비교, MCP 생태계 정리)
 - tistory-mcp PyPI 발행 반영(`uvx tistory-mcp`), wslim 상태 v0.3.2로 갱신
