@@ -30,20 +30,20 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 **Programming**
 
-<img src="assets/badges/python.svg"/> <img src="assets/badges/typescript.svg"/> <img src="assets/badges/dart.svg"/>
+<img src="assets/badges/python.svg"/> <img src="assets/badges/typescript.svg"/> <img src="assets/badges/dart.svg"/> <img src="assets/badges/java.svg"/> <img src="assets/badges/powershell.svg"/>
 
 **AI / LLM**
 
-<img src="assets/badges/ollama.svg"/> <img src="assets/badges/gemma.svg"/> <img src="assets/badges/hugging-face.svg"/> <img src="assets/badges/claude.svg"/> <img src="assets/badges/rag-bge-m3-bm25-rrf.svg"/>
+<img src="assets/badges/ollama.svg"/> <img src="assets/badges/gemma.svg"/> <img src="assets/badges/hugging-face.svg"/> <img src="assets/badges/claude.svg"/> <img src="assets/badges/mcp.svg"/> <img src="assets/badges/pytorch.svg"/> <img src="assets/badges/scikit-learn.svg"/> <img src="assets/badges/rag-bge-m3-bm25-rrf.svg"/>
 
 **Backend / Frontend**
 
-<img src="assets/badges/fastapi.svg"/> <img src="assets/badges/next-js.svg"/> <img src="assets/badges/react.svg"/> <img src="assets/badges/vue-js.svg"/> <img src="assets/badges/flutter.svg"/> 
+<img src="assets/badges/fastapi.svg"/> <img src="assets/badges/spring-boot.svg"/> <img src="assets/badges/next-js.svg"/> <img src="assets/badges/react.svg"/> <img src="assets/badges/vite.svg"/> <img src="assets/badges/tailwind-css.svg"/> <img src="assets/badges/shadcn-ui.svg"/> <img src="assets/badges/vue-js.svg"/> <img src="assets/badges/flutter.svg"/> <img src="assets/badges/pyside6.svg"/> 
 
 **Data / Infra**
 
-<img src="assets/badges/postgresql.svg"/> <img src="assets/badges/qdrant.svg"/> <img src="assets/badges/sqlite.svg"/> <img src="assets/badges/bigquery.svg"/> <img src="assets/badges/docker.svg"/>
-<img src="assets/badges/kubernetes-k3s.svg"/> <img src="assets/badges/grafana.svg"/> <img src="assets/badges/linux-wsl2.svg"/>
+<img src="assets/badges/postgresql.svg"/> <img src="assets/badges/qdrant.svg"/> <img src="assets/badges/sqlite.svg"/> <img src="assets/badges/bigquery.svg"/> <img src="assets/badges/docker.svg"/> <img src="assets/badges/redis.svg"/> <img src="assets/badges/celery.svg"/>
+<img src="assets/badges/kubernetes-k3s.svg"/> <img src="assets/badges/grafana.svg"/> <img src="assets/badges/mlflow.svg"/> <img src="assets/badges/dvc.svg"/> <img src="assets/badges/linux-wsl2.svg"/>
 
 ---
 
@@ -120,6 +120,9 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
+### v2.12.0 (2026-12-10)
+- Tech Stack 배지 14종 추가(실사용 의존성 기준): Java·PowerShell, MCP·PyTorch·scikit-learn, Spring Boot·Vite·Tailwind CSS·shadcn/ui·PySide6, Redis·Celery·MLflow·DVC (저장소 내 SVG)
+
 ### v2.11.0 (2026-12-10)
 - About Me를 주요 작업 기준으로 갱신 — 폐쇄망 RAG 챗봇 배포·운영, 국책 R&D, 업무 플랫폼 풀스택, 생성형 AI POC, MCP 오픈소스 공개 반영
 
