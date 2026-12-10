@@ -36,7 +36,7 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 **Backend / Frontend**
 
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> 
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> 
 
 **Data / Infra**
 
@@ -59,9 +59,9 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 | **도메인 특화 AI 플랫폼** | 멀티 모델 패밀리 설계, 다중 품질 게이트 데이터 파이프라인, 프라이버시 보존 학습 | Python · LangGraph · ChromaDB · vLLM | 🏗 개발 중 |
 | **보안 점검 자동화 플랫폼** | 점검·조치 자동화 데스크톱 플랫폼 — 확장형 에이전트 아키텍처, 실시간 스트리밍 UI | PySide6 · Bash/PowerShell 에이전트 · SQLite | 🏗 개발 중 |
 | **qna-dataset-generator** | PDF→QnA 데이터셋 다단계 파이프라인 — 시맨틱 청킹, LLM Judge 평가, ROUGE 중복·과복사 검증, 멀티호스트 GPU 병렬 | Python · Ollama · pdfplumber | ✅ 완료 |
-| **claude_dashboard** | Claude Code 토큰 사용량 대시보드 — 로컬 JSONL 로그 파싱 기반 증분 수집·멱등 적재·시각화 | FastAPI · PostgreSQL · Grafana | ✅ 운영 |
-| [**tistory-mcp**](https://github.com/jangsejong/tistory-mcp) | 티스토리 블로그 운영을 AI 클라이언트의 MCP 도구로 노출 — 세션 기반 API 어댑터, 마크다운→HTML 변환, 발행 안전 게이트(비공개 기본·삭제 확인·호출 상한) | Python · MCP SDK · httpx · Playwright | ✅ v0.2.0 · 공개 |
-| **wslim** | WSL2 가상디스크 용량 회수 자동화 — 부팅 없는 fstrim, 기본 dry-run, 볼륨 삭제 경로 없음 | PowerShell · Pester | ✅ v0.3.1 |
+| **claude_dashboard** | Claude Code 토큰 사용량 대시보드 — 로컬 JSONL 로그 파싱 기반 증분 수집·멱등 적재·시각화 | FastAPI · PostgreSQL · Grafana | ✅ 완료 |
+| [**tistory-mcp**](https://github.com/jangsejong/tistory-mcp) | 티스토리 블로그 운영을 AI 클라이언트의 MCP 도구로 노출 — 세션 기반 API 어댑터, 마크다운→HTML 변환, 발행 안전 게이트(비공개 기본·삭제 확인·호출 상한), PyPI 배포(`uvx tistory-mcp`) | Python · MCP SDK · httpx · Playwright | ✅ v0.2.0 · 공개 · PyPI |
+| **wslim** | WSL2 가상디스크 용량 회수 자동화 — 부팅 없는 fstrim, 기본 dry-run, 볼륨 삭제 경로 없음 | PowerShell · Pester | ✅ v0.3.2 |
 | **AI Usage Hub** | 조직 AI/LLM 사용량 통합 모니터링 — 2계층 수집(Admin API + LiteLLM 게이트웨이), Shadow AI 가시화, 인원 단위 비용 집계 | FastAPI · Next.js · LiteLLM | 🧪 POC |
 
 이 외에도 **신규 솔루션 기획·설계**, **문서 작성 자동화**, **원격 인프라 구성** 등 기획·자동화 작업을 병행합니다.
@@ -94,7 +94,10 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 ## 📝 Writing
 
+- [티스토리 블로그를 AI 와 함께 쓰기 — 비공식 MCP 서버 tistory-mcp 를 공개합니다](https://hcmvietnam.tistory.com/98) (2026-10)
 - [Claude Code 6개월 써보고 정리한, Claude 잘 쓰는 법 (CLAUDE.md·훅·메모리·검증)](https://hcmvietnam.tistory.com/94) (2026-10)
+- [Claude Opus 5.5 vs Fable 5.1, 그래서 뭘 써야 할까?](https://hcmvietnam.tistory.com/93) (2026-10)
+- [Claude MCP 생태계 정리: AI 개발자를 위한 필수 MCP 추천](https://hcmvietnam.tistory.com/92) (2026-10)
 - Blog : https://hcmvietnam.tistory.com
 
 ---
@@ -115,6 +118,11 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
+### v2.8.0 (2026-12-10)
+- Writing 섹션에 블로그 글 3건 추가(tistory-mcp 공개 글, Claude 모델 비교, MCP 생태계 정리)
+- tistory-mcp PyPI 발행 반영(`uvx tistory-mcp`), wslim 상태 v0.3.2로 갱신
+- 사용량 대시보드 상태 운영 → 완료로 정정, Tech Stack에 React 배지 추가
+
 ### v2.7.0 (2026-10-27)
 - tistory-mcp 공개 저장소 링크 추가(Public 전환), 상태 v0.2.0, 설명에 티스토리 명시
 
