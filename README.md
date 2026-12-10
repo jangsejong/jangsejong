@@ -45,18 +45,16 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 ---
 
-## 🚀 Featured Projects (2026)
+## 🚀 Featured Projects (2027)
 
 > 현재 소속에서 수행 중인 프로젝트와 개인 오픈소스(tistory-mcp)입니다. 업무 프로젝트는 특성상 대부분 private 저장소이며, 내용은 일반화해 소개합니다. 문의 주시면 소개 가능한 범위에서 설명드립니다.
 
 | 프로젝트 | 소개 | 핵심 기술 | 상태 |
 |---|---|---|---|
-| **온프레미스 RAG 챗봇** | 단일 Docker 컨테이너 RAG — 하이브리드 검색(bge-m3 + 형태소 BM25 + RRF), PII 필터·안전 게이트, 출처 하이라이트 | FastAPI · Ollama(Gemma) · SQLite VectorStore · Vue 3 | ✅ 운영 |
 | **프로젝트 관리 플랫폼** | 모듈형 프로젝트 관리 웹 플랫폼 — 설치 환경별 기능 모듈 구성, 전자서명 기반 라이선스 | FastAPI · React(Vite) · PostgreSQL | 🏗 개발 중 |
 | **온디바이스 접근성 도우미** | 온디바이스 AI 스마트폰 접근성 도우미 — 앱 자동 분류 큰글씨 런처·음성 명령 실행·생활 루틴 추천 | Flutter · Gemma 4 E2B on-device · LiteRT-LM | ✅ 완료 |
 | **AI 위험 판별 서비스** | 다중 신호 기반 위험 판별 PWA — 예방·탐지·사후 대응 단계별 안내 | Next.js 15 · FastAPI · Spring Boot · GCP Cloud Run | ✅ 완료 |
 | **큐레이션 SaaS** | 다중 소스 일일 자동 수집 + 시맨틱 임베딩 매칭 큐레이션 | FastAPI · Next.js 15 · PostgreSQL · Qdrant | ✅ 운영 |
-| **AI 롤플레이 트레이닝** | AI 가상 상대 롤플레이, 루브릭 자동평가, 발음 명료도(GOP) 분석, 문서 기반 사실검증 | Next.js · Ollama · wav2vec2 · CosyVoice2 | 🧪 POC |
 | **qna-dataset-generator** | PDF→QnA 데이터셋 다단계 파이프라인 — 시맨틱 청킹, LLM Judge 평가, ROUGE 중복·과복사 검증, 멀티호스트 GPU 병렬 | Python · Ollama · pdfplumber | ✅ 완료 |
 | **AI 코딩 사용량 대시보드** | Claude Code 토큰 사용량 대시보드 — 로컬 JSONL 로그 파싱 기반 증분 수집·멱등 적재·시각화 | FastAPI · PostgreSQL · Grafana | ✅ 완료 |
 | [**tistory-mcp**](https://github.com/jangsejong/tistory-mcp) | 티스토리 블로그 운영을 AI 클라이언트의 MCP 도구로 노출 — 세션 기반 API 어댑터, 마크다운→HTML 변환, 발행 안전 게이트(비공개 기본·삭제 확인·호출 상한), PyPI 배포(`uvx tistory-mcp`) | Python · MCP SDK · httpx · Playwright | ✅ v0.2.0 · 공개 · PyPI |
@@ -72,6 +70,8 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 | 프로젝트 | 수행 내용 | 분야 |
 |---|---|---|
 | **자율제조 기반 조선용 알루미늄 초후판 고품질·고효율 절단시스템 개발** (2026~) | 국책 R&D 과제(주관기관) — 절단 공정 수준 진단, 합금·두께·형상별 AI 학습 데이터셋 설계·구축, **절단조건 최적화·결함 검출 AI 모델 개발**, 탄소배출 분석·통합 운영 플랫폼 개발, 실증 인프라 구축·운영 및 M&V 검증 | AI · 자율제조 R&D |
+| **외교부 폐쇄망 RAG 챗봇** (2026) | 외교부 폐쇄망 환경에 단일 Docker 컨테이너 RAG 챗봇을 **설계·구축하고 배포·운영** — 하이브리드 검색(bge-m3 + 형태소 BM25 + RRF), PII 필터·안전 게이트, 출처 하이라이트 (FastAPI · Ollama(Gemma) · Vue 3) | LLM · RAG |
+| **교보생명 AI 롤플레이 트레이닝** (2026) | 교보생명을 고객사로, AI 가상 상대 롤플레이 트레이닝 **POC 개발** — 루브릭 자동평가, 발음 명료도(GOP) 분석, 문서 기반 사실검증 (Next.js · Ollama · wav2vec2 · CosyVoice2) | Generative AI · POC |
 | **지방재정 지능화 서비스 구축사업** (2025) | 과기정통부·NIA 초거대 AI 서비스 개발 지원사업 공공과제(한국지역정보개발원 발주 · 행정안전부 협력) — 지방재정정책지원시스템 '정책도움e' 생성형 AI 서비스의 기반이 되는 **지방재정 데이터 ETL 파이프라인 구축 및 DB 설계·마이그레이션** 수행 | AI · Data Engineering |
 | **글로벌 가상피팅 커뮤니티 플랫폼 구축 연구과제** (2024) | 중소기업기술정보진흥원(TIPA) R&D 과제 — 2D/3D Hybrid Virtual Try-on 엔진 개발을 통한 글로벌 가상피팅 커뮤니티 플랫폼 구축, **연구원으로 참여** | Computer Vision · R&D |
 | **대상(주) 시장 데이터 대시보드** (2024) | 청정원·종가 브랜드의 식품기업 대상(주)을 고객사로, 시장·커머스 데이터를 **매주 크롤링·정제하여 대시보드로 제공** | Data Pipeline |
@@ -118,6 +118,10 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
+### v2.10.0 (2026-12-10)
+- Featured Projects 제목을 2027로 변경
+- RAG 챗봇(외교부 폐쇄망 배포·운영)·AI 롤플레이 트레이닝(교보생명)을 Featured에서 Career Projects로 이동
+
 ### v2.9.1 (2026-12-10)
 - Career Projects 국책 R&D 과제의 수행 내용(주관기관 담당 기술) 추가
 
