@@ -2,7 +2,7 @@
 
 # 👋 Sejong Jang (Toma)
 
-**AI / Data Engineer @ 시너지온 기업부설연구소 TSP팀**
+**AIA / Artificial Intelligence @ 시너지온 기업부설연구소 TSP팀**
 
 Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
