@@ -123,11 +123,8 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
-### v2.12.5 (2026-12-10)
-- Data에 Apache Airflow 배지 추가
-
 ### v2.12.4 (2026-12-10)
-- Data에 Apache Spark 배지 추가
+- Data에 Apache Spark, Apache Airflow 배지 추가
 - DevOps / Infra의 Kubernetes(k3s) 배지를 Kubernetes(k8s)·K3s 두 개로 분리
 
 ### v2.12.3 (2026-12-10)
