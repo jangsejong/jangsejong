@@ -57,8 +57,6 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 | **AI 위험 판별 서비스** | 다중 신호 기반 위험 판별 PWA — 예방·탐지·사후 대응 단계별 안내 | Next.js 15 · FastAPI · Spring Boot · GCP Cloud Run | ✅ 완료 |
 | **큐레이션 SaaS** | 다중 소스 일일 자동 수집 + 시맨틱 임베딩 매칭 큐레이션 | FastAPI · Next.js 15 · PostgreSQL · Qdrant | ✅ 운영 |
 | **AI 롤플레이 트레이닝** | AI 가상 상대 롤플레이, 루브릭 자동평가, 발음 명료도(GOP) 분석, 문서 기반 사실검증 | Next.js · Ollama · wav2vec2 · CosyVoice2 | 🧪 POC |
-| **도메인 특화 AI 플랫폼** | 멀티 모델 패밀리 설계, 다중 품질 게이트 데이터 파이프라인, 프라이버시 보존 학습 | Python · LangGraph · ChromaDB · vLLM | 🏗 개발 중 |
-| **보안 점검 자동화 플랫폼** | 점검·조치 자동화 데스크톱 플랫폼 — 확장형 에이전트 아키텍처, 실시간 스트리밍 UI | PySide6 · Bash/PowerShell 에이전트 · SQLite | 🏗 개발 중 |
 | **qna-dataset-generator** | PDF→QnA 데이터셋 다단계 파이프라인 — 시맨틱 청킹, LLM Judge 평가, ROUGE 중복·과복사 검증, 멀티호스트 GPU 병렬 | Python · Ollama · pdfplumber | ✅ 완료 |
 | **AI 코딩 사용량 대시보드** | Claude Code 토큰 사용량 대시보드 — 로컬 JSONL 로그 파싱 기반 증분 수집·멱등 적재·시각화 | FastAPI · PostgreSQL · Grafana | ✅ 완료 |
 | [**tistory-mcp**](https://github.com/jangsejong/tistory-mcp) | 티스토리 블로그 운영을 AI 클라이언트의 MCP 도구로 노출 — 세션 기반 API 어댑터, 마크다운→HTML 변환, 발행 안전 게이트(비공개 기본·삭제 확인·호출 상한), PyPI 배포(`uvx tistory-mcp`) | Python · MCP SDK · httpx · Playwright | ✅ v0.2.0 · 공개 · PyPI |
