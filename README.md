@@ -34,7 +34,7 @@ Building **On-Premise LLM Systems · RAG Pipelines · Agentic Development**
 
 **AI / LLM**
 
-<img src="assets/badges/ollama.svg"/> <img src="assets/badges/gemma.svg"/> <img src="assets/badges/hugging-face.svg"/> <img src="assets/badges/claude.svg"/> <img src="assets/badges/mcp.svg"/> <img src="assets/badges/pytorch.svg"/> <img src="assets/badges/scikit-learn.svg"/> <img src="assets/badges/rag-bge-m3-bm25-rrf.svg"/>
+<img src="assets/badges/ollama.svg"/> <img src="assets/badges/gemma.svg"/> <img src="assets/badges/hugging-face.svg"/> <img src="assets/badges/claude.svg"/> <img src="assets/badges/mcp.svg"/> <img src="assets/badges/pytorch.svg"/> <img src="assets/badges/scikit-learn.svg"/> <img src="assets/badges/langchain.svg"/> <img src="assets/badges/langgraph.svg"/> <img src="assets/badges/vllm.svg"/> <img src="assets/badges/rag-bge-m3-bm25-rrf.svg"/>
 
 **Backend / Frontend**
 
@@ -120,6 +120,9 @@ Phone : 010-8931-이육구일
 
 <!--
 Changelog
+### v2.12.1 (2026-12-10)
+- Tech Stack AI / LLM에 LangChain·LangGraph·vLLM 배지 추가
+
 ### v2.12.0 (2026-12-10)
 - Tech Stack 배지 14종 추가(실사용 의존성 기준): Java·PowerShell, MCP·PyTorch·scikit-learn, Spring Boot·Vite·Tailwind CSS·shadcn/ui·PySide6, Redis·Celery·MLflow·DVC (저장소 내 SVG)
 
